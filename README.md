@@ -9,7 +9,7 @@
 
 这是 V24 的纯静态网页，所有动画、音效和图片导出均在浏览器内运行，不需要后端或构建步骤。
 
-- 本地：打开 `index.html`，或在项目根目录运行 `python3 -m http.server 8080` 后访问 http://localhost:8080/。
+- 本地：打开 `index.html`，或在项目根目录运行 `python3 -m http.server 8080` 后访问 <http://localhost:8080/>。
 - 静态主机：将 `index.html`、`frog.svg`、`pond.css` 和同级的全部 `.js` 放进网站根目录，默认文档设为 `index.html`。脚本和资源使用相对路径，部署在子目录时访问地址末尾要带 `/`。
 
 ## 声音
